@@ -10,6 +10,7 @@ public class App {
 		int a = 3, b = 2;
 
 		int suma = a + b;
+		
 		System.out.println("La suma es: " + suma);
 	}
 }
